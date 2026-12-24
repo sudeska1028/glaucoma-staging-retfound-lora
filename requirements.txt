@@ -1,0 +1,18 @@
+# Test edilen sürümler / tested versions: Python 3.10, Windows 11, NVIDIA RTX 4070 (8 GB)
+# PyTorch: GPU için önce kendi CUDA sürümünüze uygun torch/torchvision kurun (pytorch.org).
+# For GPU, install torch/torchvision for your CUDA version first (pytorch.org). Tested: torch 2.14.1+cu130.
+torch>=2.3
+torchvision>=0.18
+transformers>=4.47
+huggingface_hub>=0.26
+safetensors>=0.4
+numpy>=1.26
+scipy>=1.11
+scikit-learn>=1.5
+scikit-image>=0.22
+opencv-python>=4.9
+pandas>=2.1
+matplotlib>=3.8
+tqdm>=4.66
+openpyxl>=3.1       # etiket tablosu .xlsx ise / if the label table is .xlsx
+xgboost>=2.0          # sadece / only 10_deney_model_karsilastirma.py (yoksa atlanır / skipped if missing)

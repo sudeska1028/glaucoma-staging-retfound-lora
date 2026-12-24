@@ -1,0 +1,29 @@
+{
+  "omurga": "iszt/RETFound_dinov2_meh",
+  "siniflar": [
+    "0_normal",
+    "1-2_erken",
+    "4-5_gec"
+  ],
+  "ayarlar": {
+    "rank": 8,
+    "alfa": 16,
+    "lora_dropout": 0.1,
+    "lr_lora": 0.0003,
+    "lr_bas": 0.001,
+    "weight_decay": 0.05,
+    "batch": 16,
+    "max_epoch": 30,
+    "sabir": 6,
+    "sabit_epoch": 12,
+    "label_smoothing": 0.1,
+    "val_orani": 0.15,
+    "giris": 224,
+    "on_boyut": 256
+  },
+  "on_isleme": "göz alanına kırpma -> kareye tamamla -> 256px -> CLAHE (LAB-L) -> 224px -> ImageNet normalize",
+  "bas": "CLS + patch ortalaması -> LayerNorm -> Dropout -> Linear",
+  "egitim_goruntu_sayisi": 441,
+  "performans_cv": "15_deney_lora_sabit_epoch: hasta bazlı 5 katlı CV x 5 bölme, macro F1 0.738 ± 0.023",
+  "lisans": "CC BY-NC 4.0 (RETFound-DINOv2 türevi / derivative); araştırma amaçlı, klinik kullanım için değildir"
+}

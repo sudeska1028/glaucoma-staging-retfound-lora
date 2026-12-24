@@ -1,0 +1,44 @@
+# ---- Hasta verisi ve tüm çıktılar: ASLA repoya girmez / Patient data and all outputs: NEVER committed ----
+dataset*/
+veri/
+data/
+ciktilar/
+ciktilar_yedek/
+_eski_dosyalar/
+
+# Görüntüler, tablolar, diziler (hasta görüntüsü ya da etiketi içerebilir) / images, tables, arrays
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+*.bmp
+*.csv
+*.xlsx
+*.npz
+*.npy
+*.pptx
+*.pdf
+
+# Model ağırlıkları: sadece paylaşılan final model girer / weights: only the released final model
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.ckpt
+modeller/
+!model/
+!model/lora_final.pt
+!model/model_bilgisi.json
+
+# Python / ortam / environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
